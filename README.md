@@ -103,13 +103,21 @@ input. The same test suite passed on Windows and Linux in GitHub Actions.
 The official API verification workflow also passed.
 
 Public repository, hosted demo, Superteam profile and API access are ready.
-Final competition submission has not been sent. Three genuine screenshots are included below. A public demo video under three
-minutes and final submission review are still required. No customer, income or competition win is claimed.
+Final competition submission has not been sent. Three genuine screenshots and a 45-second captioned video are available.
+The video is an illustrated walkthrough of real application captures, without audio.
+Publishing it on an accepted host (YouTube, Loom or X) and final submission review
+are still required. No customer, income or competition win is claimed.
 
 Track reviewed:
 https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
 
 MIT license.
+
+## Video walkthrough
+
+[Play the 45-second walkthrough](https://shahabzeinyaslani-hub.github.io/pool-sentinel/demo.html)
+
+[Download MP4](docs/video/Pool-Sentinel-Walkthrough.mp4). Encoded as H.264, 1280 x 820, 24 fps, 45 seconds. Generated reproducibly by the Build walkthrough video workflow. No private credentials appear in the captures.
 
 ## Genuine application screenshots
 
