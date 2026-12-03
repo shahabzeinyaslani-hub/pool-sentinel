@@ -1,13 +1,307 @@
 {
-  "capturedAt":"2026-12-03T12:27:36.794Z",
-  "source":"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools",
-  "provenance":"Six of twenty pools extracted from the visible JSON response in a browser. Fields not used by this prototype were omitted. Hashes refer to this extracted payload, not the full HTTP response.",
-  "data":[
-    {"id":"solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391","attributes":{"address":"3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391","name":"Warren / BRK.Bx","pool_created_at":"2026-12-01T23:17:45Z","reserve_in_usd":"65125.9307","volume_usd":{"h24":"2230388.73821037"},"price_change_percentage":{"h24":"-42.708"}}},
-    {"id":"solana_uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU","attributes":{"address":"uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU","name":"Jellykit / SOL","pool_created_at":"2026-12-02T07:46:35Z","reserve_in_usd":"34438.1023","volume_usd":{"h24":"2977673.17881791"},"price_change_percentage":{"h24":"-85.904"}}},
-    {"id":"solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX","attributes":{"address":"zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX","name":"STONK / SOL","pool_created_at":"2026-08-12T10:51:40Z","reserve_in_usd":"517525.5603","volume_usd":{"h24":"10621350.5538485"},"price_change_percentage":{"h24":"8.388"}}},
-    {"id":"solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr","attributes":{"address":"Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr","name":"CLAUDIA / SOL","pool_created_at":"2026-10-07T01:44:30Z","reserve_in_usd":"452503.0408","volume_usd":{"h24":"2820476.87713362"},"price_change_percentage":{"h24":"-38.136"}}},
-    {"id":"solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD","attributes":{"address":"B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD","name":"SI / NVDAx","pool_created_at":"2026-09-21T15:45:01Z","reserve_in_usd":"517534.6002","volume_usd":{"h24":"1592748.72199654"},"price_change_percentage":{"h24":"9.36"}}},
-    {"id":"solana_6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS","attributes":{"address":"6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS","name":"PQC / SOL","pool_created_at":"2026-10-08T02:44:04Z","reserve_in_usd":"69041.7083","volume_usd":{"h24":"2109372.68404648"},"price_change_percentage":{"h24":"1074.355"}}}
+  "capturedAt": "2026-12-03T13:27:52.025Z",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/trending_pools",
+  "provenance": "Whitelisted public market fields from an authenticated CoinGecko API response. Hash covers this projection, not the complete HTTP response.",
+  "data": [
+    {
+      "id": "solana_uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "attributes": {
+        "address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+        "name": "Jellykit / SOL",
+        "pool_created_at": "2026-12-02T07:46:35Z",
+        "reserve_in_usd": "33641.1628",
+        "volume_usd": {
+          "h24": "2715666.92656817"
+        },
+        "price_change_percentage": {
+          "h24": "-87.303"
+        }
+      }
+    },
+    {
+      "id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "attributes": {
+        "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+        "name": "STONK / SOL",
+        "pool_created_at": "2026-08-12T10:51:40Z",
+        "reserve_in_usd": "527361.2025",
+        "volume_usd": {
+          "h24": "10752436.7529622"
+        },
+        "price_change_percentage": {
+          "h24": "18.028"
+        }
+      }
+    },
+    {
+      "id": "solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "attributes": {
+        "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+        "name": "Warren / BRK.Bx",
+        "pool_created_at": "2026-12-01T23:17:45Z",
+        "reserve_in_usd": "58687.9139",
+        "volume_usd": {
+          "h24": "2129731.48078174"
+        },
+        "price_change_percentage": {
+          "h24": "-54.934"
+        }
+      }
+    },
+    {
+      "id": "solana_6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "attributes": {
+        "address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+        "name": "PQC / SOL",
+        "pool_created_at": "2026-10-08T02:44:04Z",
+        "reserve_in_usd": "65458.4362",
+        "volume_usd": {
+          "h24": "2171222.47951503"
+        },
+        "price_change_percentage": {
+          "h24": "954.292"
+        }
+      }
+    },
+    {
+      "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "attributes": {
+        "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+        "name": "SI / NVDAx",
+        "pool_created_at": "2026-09-21T15:45:01Z",
+        "reserve_in_usd": "524236.2345",
+        "volume_usd": {
+          "h24": "1629536.29803578"
+        },
+        "price_change_percentage": {
+          "h24": "9.316"
+        }
+      }
+    },
+    {
+      "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "attributes": {
+        "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+        "name": "CLAUDIA / SOL",
+        "pool_created_at": "2026-10-07T01:44:30Z",
+        "reserve_in_usd": "470545.2168",
+        "volume_usd": {
+          "h24": "2653126.16699593"
+        },
+        "price_change_percentage": {
+          "h24": "-36.843"
+        }
+      }
+    },
+    {
+      "id": "solana_4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "attributes": {
+        "address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+        "name": "TERMINUS / SPCXx",
+        "pool_created_at": "2026-12-02T20:57:16Z",
+        "reserve_in_usd": "30628.6855",
+        "volume_usd": {
+          "h24": "2140254.84804066"
+        },
+        "price_change_percentage": {
+          "h24": "392.806"
+        }
+      }
+    },
+    {
+      "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "attributes": {
+        "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+        "name": "USELESS / SOL",
+        "pool_created_at": "2026-05-01T00:03:14Z",
+        "reserve_in_usd": "2421772.9243",
+        "volume_usd": {
+          "h24": "2398634.72973332"
+        },
+        "price_change_percentage": {
+          "h24": "-6.819"
+        }
+      }
+    },
+    {
+      "id": "solana_cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "attributes": {
+        "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+        "name": "QI / SOL",
+        "pool_created_at": "2026-10-09T04:48:07Z",
+        "reserve_in_usd": "120043.5244",
+        "volume_usd": {
+          "h24": "3201407.67002614"
+        },
+        "price_change_percentage": {
+          "h24": "737.778"
+        }
+      }
+    },
+    {
+      "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "attributes": {
+        "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+        "name": "JOB / SOL",
+        "pool_created_at": "2026-10-27T19:13:28Z",
+        "reserve_in_usd": "246043.9299",
+        "volume_usd": {
+          "h24": "1445640.47982717"
+        },
+        "price_change_percentage": {
+          "h24": "11.316"
+        }
+      }
+    },
+    {
+      "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "attributes": {
+        "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+        "name": "CATE / SOL",
+        "pool_created_at": "2026-07-26T16:32:43Z",
+        "reserve_in_usd": "1252545.1312",
+        "volume_usd": {
+          "h24": "977851.716514204"
+        },
+        "price_change_percentage": {
+          "h24": "-17.34"
+        }
+      }
+    },
+    {
+      "id": "solana_ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+      "attributes": {
+        "address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+        "name": "PQC / SOL",
+        "pool_created_at": "2026-12-03T03:56:10Z",
+        "reserve_in_usd": "38712.9294",
+        "volume_usd": {
+          "h24": "3098772.3955311"
+        },
+        "price_change_percentage": {
+          "h24": "814.42"
+        }
+      }
+    },
+    {
+      "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "attributes": {
+        "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+        "name": "TRUMP / USDC",
+        "pool_created_at": "2025-01-18T06:53:58Z",
+        "reserve_in_usd": "3553862.6125",
+        "volume_usd": {
+          "h24": "3326863.54326369"
+        },
+        "price_change_percentage": {
+          "h24": "-1.428"
+        }
+      }
+    },
+    {
+      "id": "solana_FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+      "attributes": {
+        "address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+        "name": "ishoespeed / SOL",
+        "pool_created_at": "2026-12-02T16:46:53Z",
+        "reserve_in_usd": "10738.4699",
+        "volume_usd": {
+          "h24": "1224086.78576076"
+        },
+        "price_change_percentage": {
+          "h24": "-11.618"
+        }
+      }
+    },
+    {
+      "id": "solana_2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+      "attributes": {
+        "address": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+        "name": "q/acc / SOL",
+        "pool_created_at": "2026-12-03T07:40:25Z",
+        "reserve_in_usd": "32819.8533",
+        "volume_usd": {
+          "h24": "1274750.02636029"
+        },
+        "price_change_percentage": {
+          "h24": "899.025"
+        }
+      }
+    },
+    {
+      "id": "solana_FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "attributes": {
+        "address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+        "name": "ANSEM / SOL",
+        "pool_created_at": "2026-06-16T21:05:48Z",
+        "reserve_in_usd": "657197.9209",
+        "volume_usd": {
+          "h24": "667841.938327634"
+        },
+        "price_change_percentage": {
+          "h24": "-22.874"
+        }
+      }
+    },
+    {
+      "id": "solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "attributes": {
+        "address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+        "name": "TROLL / SOL",
+        "pool_created_at": "2025-04-20T18:30:26Z",
+        "reserve_in_usd": "1665151.7518",
+        "volume_usd": {
+          "h24": "1220801.84336807"
+        },
+        "price_change_percentage": {
+          "h24": "-13.783"
+        }
+      }
+    },
+    {
+      "id": "solana_93YBjEr6ZkfG7vgtbQsHVWB9ervCG8UJ71Z2QQ8ASUjx",
+      "attributes": {
+        "address": "93YBjEr6ZkfG7vgtbQsHVWB9ervCG8UJ71Z2QQ8ASUjx",
+        "name": "PQC / SOL",
+        "pool_created_at": "2026-12-03T04:27:28Z",
+        "reserve_in_usd": "10899.9621",
+        "volume_usd": {
+          "h24": "1318413.21779102"
+        },
+        "price_change_percentage": {
+          "h24": "-1.324"
+        }
+      }
+    },
+    {
+      "id": "solana_5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "attributes": {
+        "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+        "name": "STONK / USDC",
+        "pool_created_at": "2026-10-04T05:57:40Z",
+        "reserve_in_usd": "138824.2313",
+        "volume_usd": {
+          "h24": "6784999.28643363"
+        },
+        "price_change_percentage": {
+          "h24": "17.178"
+        }
+      }
+    },
+    {
+      "id": "solana_FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "attributes": {
+        "address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+        "name": "JIMMY / SOL",
+        "pool_created_at": "2026-11-23T21:11:11Z",
+        "reserve_in_usd": "32110.5136",
+        "volume_usd": {
+          "h24": "184641.279149831"
+        },
+        "price_change_percentage": {
+          "h24": "-45.205"
+        }
+      }
+    }
   ]
 }
