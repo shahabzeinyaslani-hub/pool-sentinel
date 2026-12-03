@@ -1,0 +1,16 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {analyze,fixture,markdown} from './core.mjs';
+import {eventsFor} from './history.mjs';
+const first=analyze(fixture(0),null,{now:'2026-12-03T12:00:00Z'});
+const report=analyze(fixture(1),first,{now:'2026-12-03T12:05:00Z'});
+const html=await readFile(new URL('index.html',import.meta.url),'utf8');
+const embed=(r,h)=>'<script>window.EMBEDDED_REPORT='+JSON.stringify(r).replaceAll('<','\\u003c')+';window.EMBEDDED_HISTORY='+JSON.stringify(h).replaceAll('<','\\u003c')+';</script><script>';
+await writeFile(new URL('preview.html',import.meta.url),html.replace('<script>',embed(report,[...eventsFor(first),...eventsFor(report,first)])));
+await writeFile(new URL('sample-brief.md',import.meta.url),markdown(report));
+const snapshot=JSON.parse(await readFile(new URL('recorded-snapshot.json',import.meta.url),'utf8'));
+const recorded=analyze({data:snapshot.data},null,{mode:'recorded',source:snapshot.source,now:snapshot.capturedAt});
+recorded.provenance=snapshot.provenance;
+recorded.limitations.push(snapshot.provenance);
+await writeFile(new URL('recorded-preview.html',import.meta.url),html.replace('<script>',embed(recorded,eventsFor(recorded))));
+await writeFile(new URL('recorded-brief.md',import.meta.url),markdown(recorded));
+console.log('Created preview.html and sample-brief.md (synthetic data).');

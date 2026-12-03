@@ -1,0 +1,1 @@
+{"name":"pool-sentinel","version":"0.2.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test","demo":"node export-demo.mjs"},"engines":{"node":">=22"}}

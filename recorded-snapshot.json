@@ -1,0 +1,13 @@
+{
+  "capturedAt":"2026-12-03T12:27:36.794Z",
+  "source":"https://api.geckoterminal.com/api/v2/networks/solana/trending_pools",
+  "provenance":"Six of twenty pools extracted from the visible JSON response in a browser. Fields not used by this prototype were omitted. Hashes refer to this extracted payload, not the full HTTP response.",
+  "data":[
+    {"id":"solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391","attributes":{"address":"3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391","name":"Warren / BRK.Bx","pool_created_at":"2026-12-01T23:17:45Z","reserve_in_usd":"65125.9307","volume_usd":{"h24":"2230388.73821037"},"price_change_percentage":{"h24":"-42.708"}}},
+    {"id":"solana_uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU","attributes":{"address":"uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU","name":"Jellykit / SOL","pool_created_at":"2026-12-02T07:46:35Z","reserve_in_usd":"34438.1023","volume_usd":{"h24":"2977673.17881791"},"price_change_percentage":{"h24":"-85.904"}}},
+    {"id":"solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX","attributes":{"address":"zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX","name":"STONK / SOL","pool_created_at":"2026-08-12T10:51:40Z","reserve_in_usd":"517525.5603","volume_usd":{"h24":"10621350.5538485"},"price_change_percentage":{"h24":"8.388"}}},
+    {"id":"solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr","attributes":{"address":"Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr","name":"CLAUDIA / SOL","pool_created_at":"2026-10-07T01:44:30Z","reserve_in_usd":"452503.0408","volume_usd":{"h24":"2820476.87713362"},"price_change_percentage":{"h24":"-38.136"}}},
+    {"id":"solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD","attributes":{"address":"B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD","name":"SI / NVDAx","pool_created_at":"2026-09-21T15:45:01Z","reserve_in_usd":"517534.6002","volume_usd":{"h24":"1592748.72199654"},"price_change_percentage":{"h24":"9.36"}}},
+    {"id":"solana_6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS","attributes":{"address":"6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS","name":"PQC / SOL","pool_created_at":"2026-10-08T02:44:04Z","reserve_in_usd":"69041.7083","volume_usd":{"h24":"2109372.68404648"},"price_change_percentage":{"h24":"1074.355"}}}
+  ]
+}
