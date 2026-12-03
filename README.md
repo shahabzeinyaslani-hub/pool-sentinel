@@ -1,9 +1,29 @@
-# Pool Sentinel ? prototype 0.2
+# Pool Sentinel - prototype 0.3
 
 A read-only Solana pool monitor with raw-evidence hashes, explicit missing
 checks and time-bounded liquidity comparisons. Built on 3 December 2026.
 This is a working rule-based prototype, not a submitted competition entry,
 not a connected LLM agent, and not a revenue-generating service.
+
+
+## Online demo and verified status
+
+https://shahabzeinyaslani-hub.github.io/pool-sentinel/
+
+The hosted dashboard starts with a labelled recorded snapshot. Click
+**Load current public data** to fetch the public GeckoTerminal endpoint.
+Browser collection was verified on 3 December 2026 at 12:52 UTC: 20 real
+Solana pools were loaded, with source, timestamp and SHA-256 displayed.
+Search and evidence expansion were checked in the deployed interface.
+Public refresh is manual, rate-limited to one attempt per minute; observations
+and events remain in memory for that browser tab. No private API key is used
+or stored by the public demo. Authenticated CoinGecko collection is still
+pending and must be verified before claiming competition readiness.
+
+The static site is built with `node export-demo.mjs` and
+`node build-web.mjs`; GitHub Pages serves `docs/`. The generated browser
+analyzer is tested against the server analyzer, including Windows CRLF
+input. All 16 tests pass on GitHub Actions on Windows and Linux.
 
 ## Run without an account
 
@@ -109,7 +129,7 @@ and export. Live responses were tested with a mocked upstream; public market
 data was independently inspected in the browser. Direct live integration is
 NOT verified: the build environment cannot resolve external API hosts, and
 no API key was supplied. Browser automation could not reach the local server,
-so visual UI testing is also pending.
+the deployed static UI has since been visually checked with real public data. The local backend remains unverified against a live authenticated account.
 
 Before a competition submission:
 1. Obtain and test CoinGecko API access, including an actual live response.
@@ -117,10 +137,10 @@ Before a competition submission:
    choosing AI Agents instead, add a genuine grounded reasoning/planning
    component. Never present the current rule engine as an LLM agent.
 3. Improve coverage beyond trending pools and add actual security endpoints.
-4. Deploy, capture 2?4 real screenshots and record a demo of up to 3 minutes.
-5. Create a public GitHub repository and submit through the owner's account.
+4. Deploy, capture 2-4 real screenshots and record a demo of up to 3 minutes.
+5. Complete the Superteam profile and submit through the owner's account.
 
-The hackathon page lists a build window of 1?15 December and results on
+The hackathon page lists a build window of 1-15 December and results on
 22 December 2026. Track cash prizes are 3,000 / 2,000 / 1,250 USDC for the
 top three; API subscription awards are not cash. No prize is guaranteed.
 Repository: https://github.com/shahabzeinyaslani-hub/pool-sentinel
