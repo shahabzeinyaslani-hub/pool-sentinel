@@ -1,47 +1,45 @@
-# Pool Sentinel ? submission draft, not submitted
+# Pool Sentinel — submission draft, not submitted
 
-Suggested category: Analytics, subject to checking that track's complete
-requirements. AI Agents is not claimed: this prototype is deterministic.
+Track: Analytics, Data & Media with CoinGecko Data.
+Deadline: 15 December 2026, 23:59 UTC.
 
-## Problem
-An operator following Solana pools needs to distinguish measured changes,
-unverified security attributes and stale observations. A dramatic price move
-is not sufficient evidence of either an opportunity or fraud.
+## Public links
+- App: https://shahabzeinyaslani-hub.github.io/pool-sentinel/
+- Repository: https://github.com/shahabzeinyaslani-hub/pool-sentinel
+- Builder: @SHAHABZASLANI
+- Demo video: pending; do not submit a placeholder.
 
-## What the prototype does
-The collector samples Solana trending pools, evaluates explicit thresholds,
-compares liquidity with a recent compatible observation and records alert
-transitions. Reports carry the source endpoint, timestamp, thresholds and a
-SHA-256 of the saved observation. Unknown security properties stay unknown.
-The UI filters observations and exports an evidence brief.
+## Project name and one-line pitch
+Pool Sentinel — an evidence-first Solana pool monitor that turns liquidity, volume and price changes into explainable research alerts.
 
-## Data and status
-CoinGecko Demo/Pro integration is implemented, with keys kept server-side,
-but it has not been tested against a real authenticated account. The public
-GeckoTerminal endpoint was verified in a browser; six extracted observations
-are bundled as a clearly labelled static example. Server-side live collection
-remains unverified because this environment cannot resolve external hosts.
+## What role does CoinGecko API play?
+CoinGecko onchain pool data drives the analysis. An authenticated server-side GitHub Actions workflow retrieved 20 Solana trending pools from the Pro API on 3 December 2026 at 13:27:52 UTC. The public dashboard bundles that explicitly dated snapshot. The browser can also request fresh public GeckoTerminal data. Each analysis shows its source, capture time, projected-payload SHA-256 and rule evidence. API keys stay in GitHub Secrets and server-side headers.
 
-## Original work
-Core analysis, server, persistence, interface and tests were created for this
-project from 3 December 2026. Development used an AI assistant. No third-party
-application template is included. License: MIT.
+Verification run: https://github.com/shahabzeinyaslani-hub/pool-sentinel/actions/runs/47115939821
 
-## Required before submitting
-- Confirm Analytics track requirements and eligibility.
-- Supply an owner-controlled GitHub and Superteam profile.
-- Verify actual CoinGecko data collection with authorized API access.
-- Publish a working app/repository, capture genuine screenshots, and record
-  a demo under three minutes.
-- Replace every missing URL with a verified public URL.
+## How does the project use Solana?
+The tool analyses Solana DEX pool addresses and onchain market data: reported liquidity, 24-hour volume, price changes and pool creation age. Pool evidence links to GeckoTerminal. It is read-only and does not connect wallets, sign transactions or execute trades.
 
-No deployment, customer, sale, prize or financial return is claimed.
+## Team members
+@SHAHABZASLANI
 
-## Demo outline (under three minutes)
-0:00?0:20: Explain the observation problem and show the data mode badge.
-0:20?0:55: Filter a real recorded observation, inspect source and timestamp.
-0:55?1:25: Show the synthetic liquidity-drop scenario, labelled as a fixture.
-1:25?1:55: Inspect raw evidence hash, missing checks and alert activity.
-1:55?2:20: Export a brief and show custom thresholds.
-2:20?2:50: Demonstrate verified live collection only after that works;
-otherwise state explicitly that this segment is pending.
+## API feedback
+The onchain pool endpoint made it straightforward to build source-linked analysis. Keeping authenticated collection separate from the static public dashboard helped protect the key and label data freshness accurately.
+
+## Original work and limits
+Built from 3 December 2026 during the hackathon, with an AI coding assistant. Original analyzer, persistence, interface and tests; MIT license. Deterministic rules, not an LLM. Eighteen automated tests cover analysis, history, server behavior and official-data collection. Alerts identify conditions for further research; they do not establish token safety. Missing security checks remain unknown. No customer, sale, prize or financial return is claimed.
+
+## Demo recording script (about 2 minutes)
+- 0:00–0:15: Show the working dashboard. “Pool Sentinel helps a researcher inspect Solana pool conditions with evidence rather than a safety score.”
+- 0:15–0:35: Point to the recorded-data badge, source and capture time. “This bundled sample is an authenticated CoinGecko observation from 3 December. Recorded data is labelled explicitly.”
+- 0:35–1:00: Filter a pool and expand its evidence. Explain the actual triggered rule, reported liquidity, volume and price change. Do not imply a historical drop unless a compatible previous observation exists.
+- 1:00–1:20: Point to unknown security attributes. “These market observations cannot establish mint authority, holder concentration or locked liquidity.”
+- 1:20–1:40: Click Load current public data and show the resulting mode/time only if the request succeeds. If it fails, show the error honestly and retain the recorded-data explanation.
+- 1:40–1:55: Export the evidence brief. Show source links and the projected-payload hash.
+- 1:55–2:10: Show the repository, official-data verification run and test instructions. Close with intended users: researchers following changing Solana pool conditions.
+
+## Remaining before submission
+- Capture two to four genuine screenshots and add them to README.
+- Record the working app following the script; publish a viewable video on YouTube, Loom or X.
+- Add the real video URL to the form.
+- Review the completed entry, then have the owner perform final prize-entry submission.
