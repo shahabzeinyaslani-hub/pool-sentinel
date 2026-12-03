@@ -103,11 +103,23 @@ input. The same test suite passed on Windows and Linux in GitHub Actions.
 The official API verification workflow also passed.
 
 Public repository, hosted demo, Superteam profile and API access are ready.
-Final competition submission has not been sent. A demo video under three
-minutes, two to four genuine screenshots/GIFs and final submission review
-are still required. No customer, income or competition win is claimed.
+Final competition submission has not been sent. Three genuine screenshots are included below. A public demo video under three
+minutes and final submission review are still required. No customer, income or competition win is claimed.
 
 Track reviewed:
 https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
 
 MIT license.
+
+## Genuine application screenshots
+
+Captured from the deployed application on 3 December 2026. These are actual UI captures, not mock-ups. The walkthrough video uses these still captures and captions; it is not a continuous screen recording.
+
+### Recorded official market snapshot
+![Recorded dashboard](docs/screenshots/01-dashboard.jpg)
+
+### Expanded source evidence
+![Pool evidence](docs/screenshots/02-evidence.jpg)
+
+### Successful public live refresh
+![Live refresh](docs/screenshots/03-live.jpg)
