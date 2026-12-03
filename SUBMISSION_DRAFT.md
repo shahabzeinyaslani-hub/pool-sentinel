@@ -7,7 +7,8 @@ Deadline: 15 December 2026, 23:59 UTC.
 - App: https://shahabzeinyaslani-hub.github.io/pool-sentinel/
 - Repository: https://github.com/shahabzeinyaslani-hub/pool-sentinel
 - Builder: @SHAHABZASLANI
-- Demo video: pending; do not submit a placeholder.
+- Video file and player: https://shahabzeinyaslani-hub.github.io/pool-sentinel/demo.html
+- Accepted video host (YouTube/Loom/X): pending; do not substitute a placeholder.
 
 ## Project name and one-line pitch
 Pool Sentinel — an evidence-first Solana pool monitor that turns liquidity, volume and price changes into explainable research alerts.
@@ -39,7 +40,8 @@ Built from 3 December 2026 during the hackathon, with an AI coding assistant. Or
 - 1:55–2:10: Show the repository, official-data verification run and test instructions. Close with intended users: researchers following changing Solana pool conditions.
 
 ## Remaining before submission
-- Capture two to four genuine screenshots and add them to README.
-- Record the working app following the script; publish a viewable video on YouTube, Loom or X.
+- DONE: three genuine application screenshots are in README.
+- DONE: a 45-second H.264 illustrated walkthrough from those captures is in docs/video, with a public player.
+- Publish the video on YouTube, Loom or X (owner approval for public X publication requested).
 - Add the real video URL to the form.
 - Review the completed entry, then have the owner perform final prize-entry submission.
