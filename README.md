@@ -105,8 +105,8 @@ The official API verification workflow also passed.
 Public repository, hosted demo, Superteam profile and API access are ready.
 Final competition submission has not been sent. Three genuine screenshots and a 45-second captioned video are available.
 The video is an illustrated walkthrough of real application captures, without audio.
-Publishing it on an accepted host (YouTube, Loom or X) and final submission review
-are still required. No customer, income or competition win is claimed.
+The video is publicly published on X. Final owner review and competition submission
+remain pending. No customer, income or competition win is claimed.
 
 Track reviewed:
 https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
@@ -114,6 +114,8 @@ https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coing
 MIT license.
 
 ## Video walkthrough
+
+[Public X demo video](https://x.com/SHAHABZASLANI/status/2128486284729766217)
 
 [Play the 45-second walkthrough](https://shahabzeinyaslani-hub.github.io/pool-sentinel/demo.html)
 
