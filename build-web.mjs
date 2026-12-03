@@ -7,7 +7,7 @@ const core=(await readFile(new URL('core.mjs',root),'utf8'))
 if(core.includes('createHash'))throw Error('Browser build still contains Node crypto');
 await writeFile(new URL('core-browser.mjs',out),core);
 await copyFile(new URL('history.mjs',root),new URL('history.mjs',out));
-let html=await readFile(new URL('recorded-preview.html',root),'utf8');
+let html=(await readFile(new URL('recorded-preview.html',root),'utf8')).replace(/\r\n/g,'\n');
 const marker='<script>\nlet report=null;';
 if(!html.includes(marker))throw Error('UI script marker changed');
 html=html.replace(marker,'<script type="module">\nimport {analyze} from "./core-browser.mjs";\nimport {eventsFor} from "./history.mjs";\nlet report=null;');
