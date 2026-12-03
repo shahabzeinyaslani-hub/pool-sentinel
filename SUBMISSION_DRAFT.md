@@ -1,4 +1,4 @@
-# Pool Sentinel — submission draft, not submitted
+# Pool Sentinel — submitted 3 December 2026
 
 Track: Analytics, Data & Media with CoinGecko Data.
 Deadline: 15 December 2026, 23:59 UTC.
@@ -44,4 +44,4 @@ Built from 3 December 2026 during the hackathon, with an AI coding assistant. Or
 - DONE: a 45-second H.264 illustrated walkthrough from those captures is in docs/video, with a public player.
 - DONE: video and introduction published on X with explicit owner approval.
 - DONE: real video URL and tweet link added to the prepared form.
-- Review the completed entry, then have the owner perform final prize-entry submission.
+- DONE: owner completed final prize-entry submission on 3 December 2026. Superteam displayed “Submission Received!”. This confirms receipt, not eligibility adjudication or a prize.
